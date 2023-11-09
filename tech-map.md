@@ -10,7 +10,7 @@ mindmap
             typescript
                 nextjs
                 wagmi
-                seaport-js
+                seaportjs
                 web3modal
             terraform
             solidity
@@ -28,10 +28,7 @@ mindmap
         SNFT
             バックエンド
             フロントエンド
-            snm-tools
+            snmtools
             NBoard
-
-
-
 
 ```
