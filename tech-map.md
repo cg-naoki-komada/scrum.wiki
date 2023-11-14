@@ -6,7 +6,6 @@ mindmap
         フロントエンド
             出品
                 walletconnect
-                seaportjs
                 wagmi
                 seaportjs
                 web3modal
