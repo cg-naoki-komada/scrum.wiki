@@ -1,3 +1,5 @@
+# SNFTの機能からのマップ
+
 ```mermaid
 mindmap
     top((SNFTtech))
@@ -16,6 +18,7 @@ mindmap
                 NBoard
 ```
 
+# 要素技術からのマップ
 
 ```mermaid
 mindmap
