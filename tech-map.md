@@ -12,7 +12,7 @@ mindmap
                 web3modal
         バックエンド
             バッチ処理
-                二次流通ステータスバッチ（[secondaryOnchainStatus](https://github.com/sgc-snft/snm-all/tree/dev/go/cmd/ecs/batch/secondaryOnchainStatus)）
+                二次流通ステータスバッチ（secondaryOnchainStatus）
                 Indexer
             snmtools
                 NBoard
