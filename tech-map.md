@@ -1,3 +1,21 @@
+```mermaid
+mindmap
+    top((SNFTtech))
+        フロントエンド
+            出品
+                walletconnect
+                seaportjs
+                wagmi
+                seaportjs
+                web3modal
+        バックエンド
+            バッチ処理
+                二次流通ステータスバッチ
+                Indexer
+            snmtools
+                NBoard
+```
+
 
 ```mermaid
 mindmap
